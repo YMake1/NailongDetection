@@ -1,0 +1,4 @@
+Pillow==11.1.0
+resnest==0.0.6b20230402
+torch==2.5.0+cu124
+torchvision==0.20.0+cu124
